@@ -1,0 +1,40 @@
+# Desabilitar listado de directorios
+Options -Indexes
+
+# Usar index.php como archivo por defecto
+DirectoryIndex index.php index.html
+
+# Activar mod_rewrite
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /pet-spa/
+    
+    # Si es un directorio o archivo existente, déjalo ser
+    RewriteCond %{REQUEST_FILENAME} -d [OR]
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+    
+    # Redirige todas las peticiones a index.php para que maneje las rutas
+    RewriteRule ^(.*)$ index.php [L]
+</IfModule>
+
+# Prevenir acceso a archivos sensibles
+<Files "*.md">
+    Deny from all
+</Files>
+
+<FilesMatch "^\.(env|env\.example|htaccess)$">
+    Deny from all
+</FilesMatch>
+
+# Headers de seguridad
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Permitir acceso a archivos públicos
+<FilesMatch "\.(jpg|jpeg|png|gif|ico|css|js|svg|woff|woff2|ttf|eot)$">
+    Header unset X-Frame-Options
+</FilesMatch>
