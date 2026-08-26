@@ -1,0 +1,34 @@
+[2026-05-09 21:08:37] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2f885edb83fsm7027577eec.7 - gsmtp
+[2026-05-09 21:08:37] [WARNING] No se pudo enviar el correo de verificación a anahiizurieta7@gmail.com
+[2026-05-09 21:35:29] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2f888c469b6sm7229941eec.24 - gsmtp
+[2026-05-09 21:35:29] [WARNING] No se pudo enviar el correo de verificación a anahiizurieta7@gmail.com
+[2026-05-09 21:45:39] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2f888e4016asm7179527eec.28 - gsmtp
+[2026-05-09 21:45:39] [WARNING] No se pudo enviar el correo de verificación a prueba.copilot.2026@gmail.com
+[2026-05-09 21:49:40] [ERROR] Query error: Duplicate entry '' for key 'PRIMARY' | Context: {"sql":"INSERT INTO usuarios \r\n                (rol_id, nombre_completo, email, telefono, ci, direccion_fisica, password_hash, esta_verificado, activo, fecha_registro)\r\n                VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, NOW())"}
+[2026-05-09 21:49:40] [ERROR] Error al registrar cliente: Error en la consulta
+[2026-05-09 21:49:49] [ERROR] Query error: Duplicate entry '' for key 'PRIMARY' | Context: {"sql":"INSERT INTO usuarios \r\n                (rol_id, nombre_completo, email, telefono, ci, direccion_fisica, password_hash, esta_verificado, activo, fecha_registro)\r\n                VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, NOW())"}
+[2026-05-09 21:49:49] [ERROR] Error al registrar cliente: Error en la consulta
+[2026-05-09 21:52:52] [ERROR] Error al registrar cliente: No se pudo crear el usuario
+[2026-05-09 21:53:13] [ERROR] Error al registrar cliente: No se pudo crear el usuario
+[2026-05-09 21:53:25] [ERROR] Error al registrar cliente: No se pudo crear el usuario
+[2026-05-09 21:53:50] [ERROR] Error al registrar cliente: No se pudo crear el usuario
+[2026-05-09 21:54:14] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-1327865955fsm9623701c88.11 - gsmtp
+[2026-05-09 21:54:14] [WARNING] No se pudo reenviar el correo de verificación a qa1778356429570@example.com
+[2026-05-09 21:55:04] [ERROR] Error al registrar cliente: No se pudo crear el usuario
+[2026-05-09 21:55:31] [ERROR] Query error: CONSTRAINT `clientes.preferencias_notificacion` failed for `spa_mascotas_db`.`clientes` | Context: {"sql":"INSERT INTO clientes \r\n                (id_cliente, usuario_id, preferencias_notificacion, horarios_preferidos)\r\n                VALUES (?, ?, ?, ?)"}
+[2026-05-09 21:55:31] [ERROR] Error al registrar cliente: Error en la consulta
+[2026-05-09 21:56:15] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2f888c469b6sm7282939eec.24 - gsmtp
+[2026-05-09 21:56:15] [WARNING] No se pudo enviar el correo de verificación a ok1778356572306@example.com
+[2026-05-09 21:57:12] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-13278765984sm7598435c88.14 - gsmtp
+[2026-05-09 21:57:12] [WARNING] No se pudo enviar el correo de verificación a pass1778356629482@example.com
+[2026-05-09 22:00:04] [ERROR] Query error: Duplicate entry 'anahiizurieta7@gmail.com' for key 'email' | Context: {"sql":"INSERT INTO usuarios_temporales \r\n                (id_temp, email, token_validacion, fecha_expiracion, datos_json, fecha_creacion)\r\n                VALUES (?, ?, ?, ?, ?, NOW())"}
+[2026-05-09 22:00:04] [ERROR] Error al registrar cliente: Error en la consulta
+[2026-05-09 22:11:23] [ERROR] Error enviando correo: Respuesta SMTP inesperada: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2f888e4016asm7245974eec.28 - gsmtp
+[2026-05-09 22:11:23] [WARNING] No se pudo enviar el correo de verificación a anahiizurieta7@gmail.com

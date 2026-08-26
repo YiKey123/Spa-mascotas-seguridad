@@ -1,0 +1,4 @@
+[2026-06-02 05:47:12] [ERROR] Query error: MySQL server has gone away | Context: {"sql":"SELECT * FROM user_sessions WHERE refresh_token = ? AND fecha_expiracion > NOW()"}
+[2026-06-02 05:47:12] [ERROR] Error refrescando token: Error en la consulta
+[2026-06-02 05:47:12] [ERROR] Query error: MySQL server has gone away | Context: {"sql":"SELECT * FROM user_sessions WHERE refresh_token = ? AND fecha_expiracion > NOW()"}
+[2026-06-02 05:47:12] [ERROR] Error refrescando token: Error en la consulta

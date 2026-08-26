@@ -1,0 +1,12 @@
+[2026-05-20 01:21:08] [ERROR] Query error: CONSTRAINT `groomers.horario_trabajo` failed for `spa_mascotas_db`.`groomers` | Context: {"sql":"INSERT INTO groomers \r\n                (usuario_id, especialidad, turno, capacidad_simultanea, horario_trabajo, rating_promedio, activo)\r\n                VALUES (?, ?, ?, ?, ?, ?, 1)"}
+[2026-05-20 01:21:08] [ERROR] Error creando staff: Error en la consulta
+[2026-05-20 01:21:27] [ERROR] Query error: CONSTRAINT `groomers.horario_trabajo` failed for `spa_mascotas_db`.`groomers` | Context: {"sql":"INSERT INTO groomers \r\n                (usuario_id, especialidad, turno, capacidad_simultanea, horario_trabajo, rating_promedio, activo)\r\n                VALUES (?, ?, ?, ?, ?, ?, 1)"}
+[2026-05-20 01:21:27] [ERROR] Error creando staff: Error en la consulta
+[2026-05-20 01:36:19] [ERROR] Query error: CONSTRAINT `groomers.horario_trabajo` failed for `spa_mascotas_db`.`groomers` | Context: {"sql":"INSERT INTO groomers \r\n                (usuario_id, especialidad, turno, capacidad_simultanea, horario_trabajo, rating_promedio, activo)\r\n                VALUES (?, ?, ?, ?, ?, ?, 1)"}
+[2026-05-20 01:36:19] [ERROR] Error creando staff: Error en la consulta
+[2026-05-20 01:37:13] [ERROR] Query error: CONSTRAINT `groomers.horario_trabajo` failed for `spa_mascotas_db`.`groomers` | Context: {"sql":"INSERT INTO groomers \r\n                (usuario_id, especialidad, turno, capacidad_simultanea, horario_trabajo, rating_promedio, activo)\r\n                VALUES (?, ?, ?, ?, ?, ?, 1)"}
+[2026-05-20 01:37:13] [ERROR] Error creando staff: Error en la consulta
+[2026-05-20 01:37:44] [ERROR] Query error: CONSTRAINT `groomers.horario_trabajo` failed for `spa_mascotas_db`.`groomers` | Context: {"sql":"INSERT INTO groomers \r\n                (usuario_id, especialidad, turno, capacidad_simultanea, horario_trabajo, rating_promedio, activo)\r\n                VALUES (?, ?, ?, ?, ?, ?, 1)"}
+[2026-05-20 01:37:44] [ERROR] Error creando staff: Error en la consulta
+[2026-05-20 01:45:15] [ERROR] Query error: CONSTRAINT `groomers.horario_trabajo` failed for `spa_mascotas_db`.`groomers` | Context: {"sql":"INSERT INTO groomers \r\n                (usuario_id, especialidad, turno, capacidad_simultanea, horario_trabajo, rating_promedio, activo)\r\n                VALUES (?, ?, ?, ?, ?, ?, 1)"}
+[2026-05-20 01:45:15] [ERROR] Warning: fallo al crear groomer para usuario d7898abb-f8d8-403c-a64a-e935ace7d457: Error en la consulta

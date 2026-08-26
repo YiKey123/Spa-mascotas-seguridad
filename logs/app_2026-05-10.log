@@ -1,0 +1,4 @@
+[2026-05-10 04:19:47] [INFO] Correo enviado exitosamente a test1778379581@example.com | Context: {"subject":"Verifica tu cuenta en Pet Spa","via":"PHPMailer"}
+[2026-05-10 04:22:36] [INFO] Correo enviado exitosamente a anahiizurieta7@gmail.com | Context: {"subject":"Verifica tu cuenta en Pet Spa","via":"PHPMailer"}
+[2026-05-10 04:33:55] [INFO] Correo enviado exitosamente a anahiizurieta7@gmail.com | Context: {"subject":"Verifica tu cuenta en Pet Spa","via":"PHPMailer"}
+[2026-05-10 05:06:21] [INFO] Correo enviado exitosamente a anahiizurieta7@gmail.com | Context: {"subject":"Verifica tu cuenta en Pet Spa","via":"PHPMailer"}
